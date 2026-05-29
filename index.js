@@ -6,7 +6,7 @@ const replaceTemplate = require('./modules/replaceTemplate');
 
 ///////////////////////////////////////////////////////////////////
 
-// FILES
+// FILES (Learning Purposes)
 
 // Blocking, synchronous way
 // const textIn = fs.readFileSync("./txt/input.txt", "utf-8");
